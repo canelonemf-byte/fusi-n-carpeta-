@@ -1,4 +1,9 @@
+.venv/
+venv/
+.hf_cache/
 __pycache__/
 *.py[cod]
+node_modules/
+.pytest_cache/
 .streamlit/secrets.toml
 .env
